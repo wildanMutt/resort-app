@@ -2,38 +2,43 @@
     font-family: "Poppins", sans-serif;
 }
 
-.offer .flex{
-    display: flex;
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.5); /* hitam transparan */
+  border-radius: 50%; /* biar bulat */
 }
-.offer .product-card{
-    background-color: azure;
-    max-width: 24rem;
-    margin: 15px;
+/* Bulatan default */
+.carousel-indicators [data-bs-target] {
+  background-color: #ff0000; /* merah */
 }
-.offer .product-card img{
-    max-width: 100%;
+
+/* Bulatan aktif */
+.carousel-indicators .active {
+  background-color: #0000ff; /* biru */
 }
-.offer .product-card .description {
-    text-align: center;
-    padding-top: 6rem;
-    padding-bottom: 2rem;
-}
+
 
 /* Desktop */
 @media (min-width: 992px) {
-    #selamat-datang {
+    /* #selamat-datang {
         max-width: 75%;
         margin: auto;
     }
     #selamat-datang h2{
         font-size: 48px;
-    }
+        font-weight: 700;
+        color: #57564F;
+    } */
 }
 
 /* Mobile */
 @media (max-width: 991.98px) {
-    #selamat-datang {
+    /* #selamat-datang {
         max-width: 95%;
         margin: auto;
     }
+    #selamat-datang h2{
+        font-weight: 700;
+        color: #57564F;
+    } */
 }

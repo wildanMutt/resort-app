@@ -104,15 +104,16 @@
 
     <!--Content-->
     <!--Section Selamat Datang-->
-    <section class="section-content mt-5" id="selamat-datang" style="text-align: justify">
-        <h2 class="text-center">Selamat Datang di Balai Resort Center</h2>
+    <section class="container mt-5 selamat-datang" id="selamat-datang">
+        <h1 class="text-center">Selamat Datang di Balai Resort</h1>
         <p class="text-center">Modern Resort in Jepara</p>
-        <p class="mt-4">Terletak di lahan 3 hektare di lingkungan Kawasan Industri Batang, Jawa
+        <p style="text-align: justify">Terletak di lahan 3 hektare di lingkungan Kawasan Industri Batang, Jawa
             Tengah, Balai
             Resort menawarkan tempat ideal untuk acara pertemuan, liburan maupun pernikahan. Berlokasi di pesisir
             pantai
             memberikan kenyamanan tempat untuk berlibur.</p>
-        <p>Dengan 173 kamar dan suite, pengalaman kuliner yang unik, ruang pertemuan yang luas, dan tempat
+        <p style="text-align: justify">Dengan 173 kamar dan suite, pengalaman kuliner yang unik, ruang pertemuan yang
+            luas, dan tempat
             pernikahan
             yang indah, resor kami memiliki banyak fasilitas rekreasi untuk semua usia. Orang tua dapat bersantai di
             kolam renang atau sekadar menikmati sauna atau jacuzzi, bersantai dan tetap aktif di pusat kebugaran,
@@ -124,9 +125,9 @@
     </section>
     <!--End Section Selamat Datang-->
     <!--Section Penawaran Spesial-->
-    <section class="offer container mt-5" id="penawaran-spesial">
-        <h3 class="text-center">Penawaran Spesial</h3>
-        <div class="d-flex justify-content-center mt-5">
+    <section class="container mt-5" id="penawaran-spesial">
+        <h2 class="text-center">Penawaran Spesial</h2>
+        <div class="mt-5">
             <div id="carouselExampleIndicators" class="carousel slide">
                 <div class="carousel-indicators">
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
@@ -138,23 +139,69 @@
                 </div>
                 <div class="carousel-inner">
                     <div class="carousel-item active">
-                        <div class="flex">
-                            <div class="product-card"><img src="{{ asset('img/room-hotel-2.jpg') }}" alt="">
-                                <div class="description">
-                                    <h4>Kamar Saja - Saver</h4>
-                                    <p>Baca Selengkapnya</p>
+                        <div class="row justify-content-center">
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="{{ asset('img/room-hotel-2.jpg') }}" class="card-img-top"
+                                        alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Kamar Saja - Super Saver</h5>
+                                        <p class="card-text"><a href="#">Baca Selengkapnya</a></p>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="product-card"><img src="{{ asset('img/room-hotel-2.jpg') }}" alt="">
-                                <div class="description">
-                                    <h4>Kamar Saja - Saver</h4>
-                                    <p>Baca Selengkapnya</p>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="{{ asset('img/room-hotel-2.jpg') }}" class="card-img-top"
+                                        alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Kamar & Sarapan</h5>
+                                        <p class="card-text"><a href="#">Baca Selengkapnya</a></p>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="product-card"><img src="{{ asset('img/room-hotel-2.jpg') }}" alt="">
-                                <div class="description">
-                                    <h4>Kamar Saja - Saver</h4>
-                                    <p>Baca Selengkapnya</p>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="{{ asset('img/room-hotel-2.jpg') }}" class="card-img-top"
+                                        alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Tinggal Lebih Lama</h5>
+                                        <p class="card-text"><a href="#">Baca Selengkapnya</a></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="{{ asset('img/room-hotel-2.jpg') }}" class="card-img-top"
+                                        alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Beristirahat & Santai</h5>
+                                        <p class="card-text"><a href="#">Baca Selengkapnya</a></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="{{ asset('img/room-hotel-2.jpg') }}" class="card-img-top"
+                                        alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Kamar & Opsional Sarapan</h5>
+                                        <p class="card-text"><a href="#">Baca Selengkapnya</a></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="{{ asset('img/room-hotel-2.jpg') }}" class="card-img-top"
+                                        alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Tinggal & Makan Malam</h5>
+                                        <p class="card-text"><a href="#">Baca Selengkapnya</a></p>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -173,7 +220,69 @@
             </div>
         </div>
     </section>
-    <!--End Section Penawaran Spesial-->
+    <!--Section Jelajah-->
+    <section class="container">
+        <h2 class="text-center">Jelajahi Resort</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="{{ asset('img/room-hotel-4.jpg') }}" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Kamar & Hunian</h5>
+                        <p class="card-text">Temukan kamar terbaik</p>
+                        <p><a href="#">Baca Selengkapnya</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="{{ asset('img/room-hotel-3.jpg') }}" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Pernikahan & Acara</h5>
+                        <p class="card-text">Temukan kamar terbaik</p>
+                        <p><a href="#">Baca Selengkapnya</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="{{ asset('img/room-hotel-4.jpg') }}" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Fasilitas</h5>
+                        <p class="card-text">Temukan fasilitas terbaik</p>
+                        <p><a href="#">Baca Selengkapnya</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--End Section Jelajah-->
+
+    <!--Section Alamat-->
+    <section>
+        <div class="container">
+            <div class="card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <p>Tes</p>
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <div class="ratio ratio-16x9"><iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.007280395368!2d109.67658577500714!3d-6.889730367419539!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e702433c94290c5%3A0xc8551ce60a88f1bc!2sHotel%20Namira%20Syariah!5e0!3m2!1sid!2sid!4v1758646179463!5m2!1sid!2sid"
+                                    style="border:0;" allowfullscreen="" loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--End Section Alamat-->
+
+    <!--Section Footer-->
+    <footer></footer>
+    <!--End Section Footer-->
     <!--End Content-->
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
