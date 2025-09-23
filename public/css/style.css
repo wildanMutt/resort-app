@@ -1,0 +1,39 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+.offer .flex{
+    display: flex;
+}
+.offer .product-card{
+    background-color: azure;
+    max-width: 24rem;
+    margin: 15px;
+}
+.offer .product-card img{
+    max-width: 100%;
+}
+.offer .product-card .description {
+    text-align: center;
+    padding-top: 6rem;
+    padding-bottom: 2rem;
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+    #selamat-datang {
+        max-width: 75%;
+        margin: auto;
+    }
+    #selamat-datang h2{
+        font-size: 48px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 991.98px) {
+    #selamat-datang {
+        max-width: 95%;
+        margin: auto;
+    }
+}
